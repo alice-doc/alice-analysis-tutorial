@@ -29,9 +29,7 @@ ALICE uses [aliBuild](https://alisw.github.io/alibuild) to build software. aliBu
 
 ## Operating systems we support
 
-As per policy, the [primary supported platform is CERN
-CentOS 7](https://indico.cern.ch/event/642232/#3-wp3-common-tools-and-softwar):
-this is also our official deployment platform for Run 3 software.
+The primary supported platforms are AlmaLinux 9 and AlmaLinux 10.
 Other operating systems, such as macOS, are supported _as development platforms_ and _on a
 best-effort basis_.
 
@@ -40,11 +38,10 @@ best-effort basis_.
 According to your operating system, please follow the prerequisites below. You will find a list of
 packages to install and configurations to perform.
 
-**Primary supported platform:**
+**Primary supported platforms:**
 
-* [CentOS 7](prereq-centos7.md)
-* [CentOS/AlmaLinux 8](prereq-centos8.md)
 * [AlmaLinux 9](prereq-alma9.md)
+* [AlmaLinux 10](prereq-alma10.md)
 
 **Platforms supported on a best-effort basis:**
 
@@ -57,6 +54,11 @@ packages to install and configurations to perform.
       using the `-a` option (e.g. `-a ubuntu2004_x86-64` for Ubuntu 20.04).
       Use the `-a` option also with the `alienv` command.
 * [Arch Linux (Preliminary)](prereq-arch.md)
+
+**Legacy platforms** (no longer supported, instructions kept for reference):
+
+* [CentOS 7](prereq-centos7.md)
+* [CentOS/AlmaLinux 8](prereq-centos8.md)
 
 If your operating system is _not_ in any list, it does not mean our software won't work on it;
 it will be just more difficult for you to get support for it.
