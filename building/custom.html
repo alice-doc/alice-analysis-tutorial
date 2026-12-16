@@ -65,7 +65,7 @@
     <link rel="shortcut icon" href="../gitbook/images/favicon.ico" type="image/x-icon">
 
     
-    <link rel="next" href="prereq-centos7.html" />
+    <link rel="next" href="prereq-alma9.html" />
     
     
     <link rel="prev" href="./" />
@@ -170,33 +170,7 @@
             <ul class="articles">
                 
     
-        <li class="chapter " data-level="1.3.1.1" data-path="prereq-centos7.html">
-            
-                <a href="prereq-centos7.html">
-            
-                    
-                    Prerequisites for CentOS 7
-            
-                </a>
-            
-
-            
-        </li>
-    
-        <li class="chapter " data-level="1.3.1.2" data-path="prereq-centos8.html">
-            
-                <a href="prereq-centos8.html">
-            
-                    
-                    Prerequisites for CentOS 8
-            
-                </a>
-            
-
-            
-        </li>
-    
-        <li class="chapter " data-level="1.3.1.3" data-path="prereq-alma9.html">
+        <li class="chapter " data-level="1.3.1.1" data-path="prereq-alma9.html">
             
                 <a href="prereq-alma9.html">
             
@@ -209,7 +183,20 @@
             
         </li>
     
-        <li class="chapter " data-level="1.3.1.4" data-path="prereq-macos.html">
+        <li class="chapter " data-level="1.3.1.2" data-path="prereq-alma10.html">
+            
+                <a href="prereq-alma10.html">
+            
+                    
+                    Prerequisites for Alma 10
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.1.3" data-path="prereq-macos.html">
             
                 <a href="prereq-macos.html">
             
@@ -222,7 +209,7 @@
             
         </li>
     
-        <li class="chapter " data-level="1.3.1.5" data-path="prereq-ubuntu.html">
+        <li class="chapter " data-level="1.3.1.4" data-path="prereq-ubuntu.html">
             
                 <a href="prereq-ubuntu.html">
             
@@ -235,7 +222,7 @@
             
         </li>
     
-        <li class="chapter " data-level="1.3.1.6" data-path="prereq-fedora.html">
+        <li class="chapter " data-level="1.3.1.5" data-path="prereq-fedora.html">
             
                 <a href="prereq-fedora.html">
             
@@ -248,7 +235,7 @@
             
         </li>
     
-        <li class="chapter " data-level="1.3.1.7" data-path="prereq-arch.html">
+        <li class="chapter " data-level="1.3.1.6" data-path="prereq-arch.html">
             
                 <a href="prereq-arch.html">
             
@@ -261,7 +248,33 @@
             
         </li>
     
-        <li class="chapter " data-level="1.3.1.8" data-path="manual-install.html">
+        <li class="chapter " data-level="1.3.1.7" data-path="prereq-centos7.html">
+            
+                <a href="prereq-centos7.html">
+            
+                    
+                    Prerequisites for CentOS 7 (legacy)
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.1.8" data-path="prereq-centos8.html">
+            
+                <a href="prereq-centos8.html">
+            
+                    
+                    Prerequisites for CentOS 8 (legacy)
+            
+                </a>
+            
+
+            
+        </li>
+    
+        <li class="chapter " data-level="1.3.1.9" data-path="manual-install.html">
             
                 <a href="manual-install.html">
             
@@ -864,7 +877,7 @@
 <p>Building software has become an increasingly complicated operation, as our software has many
 dependencies and we expect it to work both on your laptop and on the Grid. In addition, we support
 many Linux distributions and recent macOS versions.</p>
-<p><div class="panel panel-primary"><div class="panel-heading"><h3 class="panel-title" onclick="javascript:toggle(7401638474);" id="please-follow-the-instructions-closely"><i class="fa fa-info-circle"></i> Please follow the instructions closely!<span id="heading-7401638474"></span></h3></div><div class="panel-body" id="panel-7401638474"><p>Most of the paths and procedures presented here can be adapted to your system and your taste. You
+<p><div class="panel panel-primary"><div class="panel-heading"><h3 class="panel-title" onclick="javascript:toggle(4574280348);" id="please-follow-the-instructions-closely"><i class="fa fa-info-circle"></i> Please follow the instructions closely!<span id="heading-4574280348"></span></h3></div><div class="panel-body" id="panel-4574280348"><p>Most of the paths and procedures presented here can be adapted to your system and your taste. You
 can for instance decide to use different path names, or a different directory structure, it&apos;s up to
 you, however we <strong>do not recommend you use different ways of installing the required
 dependencies.</strong></p>
@@ -881,19 +894,16 @@ procedure <strong>very carefully and without diverging from it at all</strong>.<
 <li>allows several versions of the same software to be installed at the same time.</li>
 </ul>
 <h2 id="operating-systems-we-support">Operating systems we support</h2>
-<p>As per policy, the <a href="https://indico.cern.ch/event/642232/#3-wp3-common-tools-and-softwar" target="_blank">primary supported platform is CERN
-CentOS 7</a>:
-this is also our official deployment platform for Run 3 software.
+<p>The primary supported platforms are AlmaLinux 9 and AlmaLinux 10.
 Other operating systems, such as macOS, are supported <em>as development platforms</em> and <em>on a
 best-effort basis</em>.</p>
 <h3 id="prerequisites">Prerequisites</h3>
 <p>According to your operating system, please follow the prerequisites below. You will find a list of
 packages to install and configurations to perform.</p>
-<p><strong>Primary supported platform:</strong></p>
+<p><strong>Primary supported platforms:</strong></p>
 <ul>
-<li><a href="prereq-centos7.html">CentOS 7</a></li>
-<li><a href="prereq-centos8.html">CentOS/AlmaLinux 8</a></li>
 <li><a href="prereq-alma9.html">AlmaLinux 9</a></li>
+<li><a href="prereq-alma10.html">AlmaLinux 10</a></li>
 </ul>
 <p><strong>Platforms supported on a best-effort basis:</strong></p>
 <ul>
@@ -908,6 +918,11 @@ Use the <code>-a</code> option also with the <code>alienv</code> command.</li>
 </ul>
 </li>
 <li><a href="prereq-arch.html">Arch Linux (Preliminary)</a></li>
+</ul>
+<p><strong>Legacy platforms</strong> (no longer supported, instructions kept for reference):</p>
+<ul>
+<li><a href="prereq-centos7.html">CentOS 7</a></li>
+<li><a href="prereq-centos8.html">CentOS/AlmaLinux 8</a></li>
 </ul>
 <p>If your operating system is <em>not</em> in any list, it does not mean our software won&apos;t work on it;
 it will be just more difficult for you to get support for it.</p>
@@ -966,7 +981,7 @@ the next step.</p>
                 </a>
                 
                 
-                <a href="prereq-centos7.html" class="navigation navigation-next " aria-label="Next page: Prerequisites for CentOS 7">
+                <a href="prereq-alma9.html" class="navigation navigation-next " aria-label="Next page: Prerequisites for Alma 9">
                     <i class="fa fa-angle-right"></i>
                 </a>
                 
@@ -977,7 +992,7 @@ the next step.</p>
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"🧪 Installation via alibuild","level":"1.3.1","depth":2,"next":{"title":"Prerequisites for CentOS 7","level":"1.3.1.1","depth":3,"path":"building/prereq-centos7.md","ref":"building/prereq-centos7.md","articles":[]},"previous":{"title":"Build ALICE software","level":"1.3","depth":1,"path":"building/README.md","ref":"building/README.md","articles":[{"title":"🧪 Installation via alibuild","level":"1.3.1","depth":2,"path":"building/custom.md","ref":"building/custom.md","articles":[{"title":"Prerequisites for CentOS 7","level":"1.3.1.1","depth":3,"path":"building/prereq-centos7.md","ref":"building/prereq-centos7.md","articles":[]},{"title":"Prerequisites for CentOS 8","level":"1.3.1.2","depth":3,"path":"building/prereq-centos8.md","ref":"building/prereq-centos8.md","articles":[]},{"title":"Prerequisites for Alma 9","level":"1.3.1.3","depth":3,"path":"building/prereq-alma9.md","ref":"building/prereq-alma9.md","articles":[]},{"title":"Prerequisites for macOS","level":"1.3.1.4","depth":3,"path":"building/prereq-macos.md","ref":"building/prereq-macos.md","articles":[]},{"title":"Prerequisites for Ubuntu","level":"1.3.1.5","depth":3,"path":"building/prereq-ubuntu.md","ref":"building/prereq-ubuntu.md","articles":[]},{"title":"Prerequisites for Fedora","level":"1.3.1.6","depth":3,"path":"building/prereq-fedora.md","ref":"building/prereq-fedora.md","articles":[]},{"title":"Prerequisites for ArchLinux","level":"1.3.1.7","depth":3,"path":"building/prereq-arch.md","ref":"building/prereq-arch.md","articles":[]},{"title":"Fall-back manual installation method","level":"1.3.1.8","depth":3,"path":"building/manual-install.md","ref":"building/manual-install.md","articles":[]}]},{"title":"🛠 Build the packages","level":"1.3.2","depth":2,"path":"building/build.md","ref":"building/build.md","articles":[]},{"title":"📦 Use the precompiled binaries","level":"1.3.3","depth":2,"path":"building/precomp.md","ref":"building/precomp.md","articles":[]},{"title":"💪 Develop a single package (Experimental)","level":"1.3.4","depth":2,"path":"building/devel.md","ref":"building/devel.md","articles":[]}]},"dir":"ltr"},"config":{"plugins":["katex","panels@git+https://github.com/lhcb/gitbook-plugin-panels.git#117012fdc18c96831cb88196980c0ea73b0c87b8","collapsible-menu","block-align","page-toc"],"styles":{"website":"css/website.css"},"pluginsConfig":{"collapsible-menu":{},"block-align":{},"search":{},"page-toc":{"position":"before-first","selector":".markdown-section h1, .markdown-section h2, .markdown-section h3, .markdown-section h4","showByDefault":true},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"panels":{},"katex":{},"fontsettings":{"theme":"white","family":"sans","size":2},"highlight":{},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"theme-default":{"styles":{"pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css","website":"styles/website.css"},"showLevel":false}},"theme":"default","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"ALICE Analysis Tutorial","gitbook":"*","description":"Introduction to the common analysis techniques and tools of ALICE"},"file":{"path":"building/custom.md","mtime":"2026-03-19T10:08:20.050Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2026-03-19T10:09:06.248Z"},"basePath":"..","book":{"language":""}});
+            gitbook.page.hasChanged({"page":{"title":"🧪 Installation via alibuild","level":"1.3.1","depth":2,"next":{"title":"Prerequisites for Alma 9","level":"1.3.1.1","depth":3,"path":"building/prereq-alma9.md","ref":"building/prereq-alma9.md","articles":[]},"previous":{"title":"Build ALICE software","level":"1.3","depth":1,"path":"building/README.md","ref":"building/README.md","articles":[{"title":"🧪 Installation via alibuild","level":"1.3.1","depth":2,"path":"building/custom.md","ref":"building/custom.md","articles":[{"title":"Prerequisites for Alma 9","level":"1.3.1.1","depth":3,"path":"building/prereq-alma9.md","ref":"building/prereq-alma9.md","articles":[]},{"title":"Prerequisites for Alma 10","level":"1.3.1.2","depth":3,"path":"building/prereq-alma10.md","ref":"building/prereq-alma10.md","articles":[]},{"title":"Prerequisites for macOS","level":"1.3.1.3","depth":3,"path":"building/prereq-macos.md","ref":"building/prereq-macos.md","articles":[]},{"title":"Prerequisites for Ubuntu","level":"1.3.1.4","depth":3,"path":"building/prereq-ubuntu.md","ref":"building/prereq-ubuntu.md","articles":[]},{"title":"Prerequisites for Fedora","level":"1.3.1.5","depth":3,"path":"building/prereq-fedora.md","ref":"building/prereq-fedora.md","articles":[]},{"title":"Prerequisites for ArchLinux","level":"1.3.1.6","depth":3,"path":"building/prereq-arch.md","ref":"building/prereq-arch.md","articles":[]},{"title":"Prerequisites for CentOS 7 (legacy)","level":"1.3.1.7","depth":3,"path":"building/prereq-centos7.md","ref":"building/prereq-centos7.md","articles":[]},{"title":"Prerequisites for CentOS 8 (legacy)","level":"1.3.1.8","depth":3,"path":"building/prereq-centos8.md","ref":"building/prereq-centos8.md","articles":[]},{"title":"Fall-back manual installation method","level":"1.3.1.9","depth":3,"path":"building/manual-install.md","ref":"building/manual-install.md","articles":[]}]},{"title":"🛠 Build the packages","level":"1.3.2","depth":2,"path":"building/build.md","ref":"building/build.md","articles":[]},{"title":"📦 Use the precompiled binaries","level":"1.3.3","depth":2,"path":"building/precomp.md","ref":"building/precomp.md","articles":[]},{"title":"💪 Develop a single package (Experimental)","level":"1.3.4","depth":2,"path":"building/devel.md","ref":"building/devel.md","articles":[]}]},"dir":"ltr"},"config":{"plugins":["katex","panels@git+https://github.com/lhcb/gitbook-plugin-panels.git#117012fdc18c96831cb88196980c0ea73b0c87b8","collapsible-menu","block-align","page-toc"],"styles":{"website":"css/website.css"},"pluginsConfig":{"collapsible-menu":{},"block-align":{},"search":{},"page-toc":{"position":"before-first","selector":".markdown-section h1, .markdown-section h2, .markdown-section h3, .markdown-section h4","showByDefault":true},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"panels":{},"katex":{},"fontsettings":{"theme":"white","family":"sans","size":2},"highlight":{},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"theme-default":{"styles":{"pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css","website":"styles/website.css"},"showLevel":false}},"theme":"default","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"structure":{"langs":"LANGS.md","readme":"README.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"ALICE Analysis Tutorial","gitbook":"*","description":"Introduction to the common analysis techniques and tools of ALICE"},"file":{"path":"building/custom.md","mtime":"2026-12-16T19:19:39.269Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2026-12-16T19:20:22.652Z"},"basePath":"..","book":{"language":""}});
         });
     </script>
 </div>
